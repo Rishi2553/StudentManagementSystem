@@ -17,14 +17,14 @@ public class InputUtil {
             String input = scanner.nextLine().trim();
 
             if (input.isEmpty()) {
-                System.out.println("Input cannot be empty.");
+                System.out.println("\nInput cannot be empty.");
                 continue;
             }
 
             try {
                 return Integer.parseInt(input);
             } catch (NumberFormatException e) {
-                System.out.println("Invalid input! Please enter a valid number.");
+                System.out.println("\nInvalid input! Please enter a valid number.");
             }
         }
     }

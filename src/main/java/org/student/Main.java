@@ -61,7 +61,7 @@ public class Main {
 
                     OperationResult addResult = service.addStudent(student);
 
-                    System.out.println("\n" + addResult.getMessage() + "\n");
+                    System.out.println("\n" + addResult.getMessage());
                     break;
 
 
@@ -70,7 +70,7 @@ public class Main {
                     List<Student> students = service.getAllStudents();
 
                     if (students.isEmpty()) {
-                        System.out.println("No students found.");
+                        System.out.println("\nNo students found.");
                     } else {
                         System.out.println("\n===== STUDENT RECORDS =====");
 
@@ -86,7 +86,7 @@ public class Main {
                     int searchId = input.readInt("Enter Student ID to search: ");
 
                     Student found = service.findStudentById(searchId);
-                    System.out.println(found);
+                    System.out.println("\n" + found);
                     break;
 
 
@@ -176,11 +176,11 @@ public class Main {
                             break;
 
                         case 0:
-                            System.out.println("Update cancelled.");
+                            System.out.println("\nUpdate cancelled.");
                             break;
 
                         default:
-                            System.out.println("Invalid choice.");
+                            System.out.println("\nInvalid choice.");
                             break;
                     }
 
@@ -189,7 +189,7 @@ public class Main {
                         OperationResult updateResult =
                                 service.updateStudent(updateId, updatedStudent);
 
-                        System.out.println("\n" +updateResult.getMessage()+"\n" );
+                        System.out.println("\n" + updateResult.getMessage());
                     }
                     break;
 
@@ -200,22 +200,22 @@ public class Main {
 
                     OperationResult deleteResult = service.deleteStudent(deleteId);
 
-                    System.out.println("\n" + deleteResult.getMessage()+"\n" );
+                    System.out.println("\n" + deleteResult.getMessage());
                     break;
 
 
                 // EXIT
                 case 0:
                     running = false;
-                    System.out.println("Thank you for using Student Management System!");
+                    System.out.println("\nThank you for using Student Management System!");
                     break;
 
 
                 default:
-                    System.out.println("Invalid choice. Please try again.");
+                    System.out.println("\nInvalid choice. Please try again.");
                 }
             } catch (StudentException e) {
-                System.out.println(e.getMessage());
+                System.out.println("\n" + e.getMessage());
             }
         }
     }
