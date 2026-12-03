@@ -12,8 +12,7 @@ A Java console application for adding, viewing, searching, updating, and deletin
 Run these commands from the project root:
 
 ```bash
-mvn clean package
-java -cp target/classes org.student.Main
+mvn exec:java -Dexec.mainClass="org.student.Main"
 ```
 
 Maven tests can be run separately with:
